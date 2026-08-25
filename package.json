@@ -1,0 +1,20 @@
+{
+  "name": "barshe-cost-estimator",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Barshe construction BOQ and cost estimator with client accounts, admin controls and TeleBirr payment verification workflow.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pdfkit": "^0.15.0",
+    "uuid": "^11.0.3"
+  }
+}
